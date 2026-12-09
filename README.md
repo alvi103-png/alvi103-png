@@ -31,10 +31,11 @@ I swapped drilling reports for pull requests. I bring an engineer's mindset to c
 
 ## Highlights
  
+- **1st place, Spain local track** at **Dev3pack Global Hackathon** (Barcelona, 2026) with **Zapy**, a cross-border invoicing app for freelancers, paid in USDC on Solana
 - **1st place** at the **Capgemini x InfoJobs hackathon** (Madrid, 2026) with **Faro**, an app that guides you step by step during an emergency
 - Shipped **Finance Fantasy** to the **App Store**
 - Survived my first blockchain hackathon: **Hack Meridian** in Lisbon, 27 hours on Stellar
-- Built **net2Rent** with a 5-person agile team as my final project for FullStack Bootcamp
+- Built **net2Rent** for a real client with a 5-person agile team, as my Full Stack bootcamp final project
 
 ## 🛠️ Tech stack
  
